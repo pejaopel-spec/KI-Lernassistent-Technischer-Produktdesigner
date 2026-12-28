@@ -1,6 +1,6 @@
 # KI-Lernassistent für die LTA-Umschulung zum Technischen Produktdesigner
 
-## Zusammenfassung
+## Summary
 
 Meine Projektidee ist eine KI-gestützte Lernsoftware für Menschen, die im Rahmen einer Leistung zur Teilhabe am Arbeitsleben (LTA) eine Umschulung zum Technischen Produktdesigner absolvieren.
 
